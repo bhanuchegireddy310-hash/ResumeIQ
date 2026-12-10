@@ -1,16 +1,59 @@
-# React + Vite
+# ResumeIQ – AI-Powered Resume Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+ResumeIQ is a web-based application designed to analyze resumes and provide useful insights to help users improve their resumes and understand how well they match job requirements.
 
-Currently, two official plugins are available:
+## Project Status
+🚧 In Progress
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- REST API
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Resume PDF upload
+- Resume text extraction
+- Resume data storage using MongoDB
+- Basic rule-based resume analysis
+- Resume analysis dashboard
+
+## Project Structure
+
+```text
+ResumeIQ/
+├── backend/
+│   ├── src/
+│   ├── package.json
+│   └── package-lock.json
+├── public/
+├── src/
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Future Enhancements
+
+- Gemini AI integration
+- Advanced resume analysis
+- Job description matching
+- Personalized improvement suggestions
+
+## Purpose
+
+The goal of ResumeIQ is to make resume analysis easier and help users identify areas for improvement through technology.
+
+---
+
+**Note:** This project is currently under development. More features and improvements will be added.
